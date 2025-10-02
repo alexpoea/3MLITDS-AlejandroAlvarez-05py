@@ -1,0 +1,7 @@
+Nombres: alex
+Apellidos: alvarez
+Edad: 18 anios
+Estatura: 1.77 cm
+Telefono: 9616500430
+Genero: Hombre
+
